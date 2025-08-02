@@ -1,0 +1,6 @@
+openpyxl>=3.1.0
+streamlit>=1.30.0
+
+# matplotlib or plotly could be used for charts when the remaining
+# formulas are implemented. They are not included here to keep the
+# requirements minimal.
